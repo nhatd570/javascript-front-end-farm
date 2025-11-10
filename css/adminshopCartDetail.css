@@ -1,0 +1,92 @@
+.shopingCart_Detail {
+  width: 97%;
+  background-color: rgb(237, 232, 232);
+  border-radius: 20px;
+  margin: 0 auto;
+}
+.shopingCart_Detail-slide1 {
+  width: 70%;
+  margin: 0 auto;
+  padding: 20px;
+}
+.shopingCart_Detail-slide1 h1 {
+  color: var(--blue);
+}
+#orderStatus {
+  border-radius: 20px;
+  height: 30px;
+  padding-left: 13px;
+}
+
+.upload {
+  background-color: var(--blue);
+  border-radius: 10px;
+  height: 30px;
+  width: 100px;
+  color: var(--white);
+  border: 2px solid var(--blue);
+}
+
+.shopingCart_Detail-slide2 {
+  color: var(--blue);
+  display: grid; /* Bật chế độ Grid */
+
+  /* Chia thành 2 cột bằng nhau */
+  grid-template-columns: 1fr 1fr;
+
+  /* Khoảng cách giữa các ô (cột và hàng) */
+  gap: 20px 40px;
+
+  /* Chiều rộng container chiếm 100% */
+  width: 100%;
+}
+.shopingCart_Detail-slide2 p {
+  /* Đảm bảo chữ tiêu đề không bị xuống dòng */
+  white-space: nowrap;
+}
+.shopingCart_Detail-slide2 input {
+  width: 50%;
+  height: 30px;
+  border-radius: 20px;
+}
+/* Tùy chọn: Làm cho input chiếm toàn bộ chiều rộng cột */
+.shopingCart_Detail-slide2 input[type="text"] {
+  width: 100%;
+  padding: 0 20px;
+  box-sizing: border-box; /* Quan trọng: padding không làm tăng chiều rộng tổng thể */
+}
+.shopingCart_Detail-slide3 {
+  width: 97%;
+  background-color: rgb(237, 232, 232);
+  border-radius: 20px;
+  margin: 20px auto;
+}
+.shopingCart_Detail-slide3 h1 {
+  color: var(--blue);
+  padding: 10px;
+}
+.shopingCart_Detail-slide4 {
+  width: 100%; /* Bảng chiếm toàn bộ chiều rộng container */
+  border-collapse: collapse;
+}
+.shopingCart_Detail-slide4 th,
+td {
+  border: 1px solid #dddddd; /* Đặt đường viền mỏng, xám */
+  text-align: center; /* Căn lề trái cho nội dung */
+  padding: 12px 15px; /* Thêm khoảng đệm bên trong các ô */
+}
+.shopingCart_Detail-slide4 tbody,
+tr,
+td:nth-child(1),
+img {
+  height: 100px;
+}
+.shopingCart_Detail-slide5 {
+  text-align: right;
+  padding: 20px;
+  font-size: 20px;
+  color: var(--blue);
+}
+.shopingCart_Detail-slide5 p span {
+  color: red;
+}

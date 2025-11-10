@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Shadows+Into+Light+Two&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap");
+.listProject {
+  width: 100%;
+}
+.listProject-slide1 {
+  width: 70%;
+  margin: 20px auto;
+}
+.listProject-slide1-img {
+  width: 100%;
+}
+.listProject-slide2 {
+  display: flex;
+}
+.listProject-slide3 {
+  width: 70%;
+}
+.listProject-slide3 p:first-child {
+  font-size: 30px;
+  font-family: "Manrope";
+  font-weight: bold;
+}
+.listProject-slide3 p:nth-child(2) {
+  font-size: 16px;
+  font-family: "Manrope";
+  color: #878680;
+  padding-right: 10px;
+}
+.listProject-slide4 {
+  width: 30%;
+  border-top: 3px solid #eec044;
+  border-radius: 20px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);
+}
+.listProject-slide5 {
+  width: 80%;
+  margin-top: 20px;
+  margin-left: 40px;
+}
+.listProject-slide6 {
+  margin-bottom: 20px;
+}
+.listProject-slide6 p:first-child {
+  font-family: "Manrope";
+  font-size: 14px;
+  color: #878680;
+  margin: 0;
+}
+.listProject-slide6 p:nth-child(2) {
+  font-family: "Manrope";
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0;
+}
+.listProject-slide7 {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 20px;
+}
+.listProject-slide7 a {
+  width: 40px;
+  height: 40px;
+  background-color: #f8f7f0;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.listProject-slide7 a img {
+  width: 14px;
+  height: 14px;
+}
+.listProject-slide8 {
+  width: 80%;
+  margin: 20px auto;
+}
+.listProject-slide9 {
+  text-align: center;
+}
+.listProject-slide9 p:first-child {
+  font-family: "Covered By Your Grace";
+  font-size: 24px;
+  color: #eec044;
+  margin: 0;
+}
+.listProject-slide9 p:nth-child(2) {
+  font-family: "Manrope";
+  font-size: 48px;
+  font-weight: bold;
+  margin: 0;
+}
+.listProject-slide10 {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 362px));
+  gap: 10px;
+}
+.listProject-slide11 {
+  position: relative;
+  width: 100%;
+}
+.listProject-slide11 img {
+  width: 100%;
+  display: block;
+  object-fit: cover; /* Cắt ảnh cho vừa khung */
+  object-position: center; /* Canh giữa */
+}
+.listProject-slide11 p {
+  position: absolute;
+  width: 168px;
+  font-family: "Manrope";
+  font-size: 30px;
+  font-weight: bold;
+  color: #f8f7f0;
+  margin: 0;
+  left: 30px;
+  bottom: 40px;
+}

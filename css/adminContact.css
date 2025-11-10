@@ -1,0 +1,65 @@
+.admin-Services {
+  padding-top: 20px;
+}
+.admin-Services P {
+  padding-top: 20px;
+  color: var(--blue);
+  font-weight: 500;
+  font-size: 1.5em;
+}
+.admin-contact {
+  display: flex;
+}
+
+.admin-Services textarea:nth-child(3) {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid rgba(171, 168, 168);
+  font-size: 16px;
+  padding: 5px;
+  font-family: sans-serif;
+  resize: vertical; /* cho phép kéo cao thấp */
+}
+.admin-ServicesInput button {
+  width: 100px;
+  height: 30px;
+  border-radius: 20px;
+  border: 1px;
+}
+.admin-ServicesInput button:hover {
+  background-color: var(--blue);
+  color: var(--white);
+}
+.admin-Servicesimg {
+  width: 100%;
+  height: auto;
+}
+.admin-Servicesimg img {
+  width: 100%;
+  height: auto;
+}
+.file-upload-container {
+  display: flex;
+  border: 1px dotted #b0aeae;
+  flex-direction: column; /* chữ ở trên, nút ở dưới */
+  align-items: center; /* căn giữa ngang */
+  justify-content: center;
+  height: 200px; /* chiều cao vùng chứa, bạn chỉnh theo ý */
+}
+#file-name {
+  margin-bottom: 10px; /* cách chữ với nút */
+  font-size: 14px;
+  color: #333;
+}
+.custom-upload {
+  display: inline-block;
+  background: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.custom-upload:hover {
+  background: #45a049;
+}

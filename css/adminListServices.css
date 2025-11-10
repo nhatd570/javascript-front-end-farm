@@ -1,0 +1,48 @@
+.adminListServicesCategories {
+  width: 100%;
+  height: 150px;
+}
+.adminListServicesCategories select {
+  width: 100%;
+  height: 50px;
+  border-radius: 10px;
+}
+
+.adminListServices {
+  width: 100%;
+
+  background-color: #b0aeae;
+}
+.adminListServices table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+.adminListServices table thead {
+  background-color: var(--blue);
+}
+.adminListServices table thead tr {
+  font-size: 600;
+}
+.adminListServices table thead tr td {
+  text-align: center;
+  height: 50px;
+  border: 1px solid var(--white);
+}
+.adminListServices tbody tr td {
+  border: 1px solid var(--white);
+  text-align: center;
+}
+.adminListServices tbody tr td:nth-child(4) img {
+  width: 80px;
+  margin: 3px 3px;
+}
+.adminListServices tbody tr td:nth-child(5) button {
+  width: 100px;
+  height: 30px;
+  border: 2px solid #b0aeae;
+  border-radius: 20px;
+}
+.adminListServices tbody tr td:nth-child(5) button:hover {
+  background-color: var(--blue);
+}

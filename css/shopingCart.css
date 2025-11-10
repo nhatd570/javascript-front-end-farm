@@ -1,0 +1,98 @@
+.shopingCart-slide1 {
+  width: 80%;
+  margin: 20px auto;
+  display: flex;
+  border: 1px solid rgb(192, 189, 189);
+}
+.shopingCart-slide2 {
+  width: 60%;
+  margin: 10px;
+}
+.shopingCart-slide2 table {
+  width: 100%;
+}
+.shopingCart-slide2 table thead {
+  background-color: rgb(177, 177, 177);
+  text-align: center;
+}
+
+.shopingCart-slide2 table tbody tr td:first-child {
+  max-width: 40px;
+}
+.shopingCart-slide2 table tbody tr td:first-child img {
+  width: 100%;
+}
+.shopingCart-slide2 table tbody tr td:first-child p {
+  text-align: center;
+  margin: 0;
+  color: rgb(233, 64, 64);
+}
+.shopingCart-slide2 table tbody tr td:nth-child(2) {
+  max-width: 200px;
+  padding: 3px;
+}
+.shopingCart-slide2 table tbody tr td:nth-child(3) {
+  max-width: 100px;
+  padding: 7px;
+}
+.shopingCart-slide2 table tbody tr td:nth-child(3) input {
+  width: 80%;
+}
+.shopingCart-slide2 table tbody tr td:nth-child(4) {
+  max-width: 100px;
+  padding: 7px;
+}
+.shopingCart-slide3 {
+  font-size: 16px;
+  font-weight: bolder;
+  border-bottom: 1px solid rgb(192, 189, 189);
+}
+.shopingCart-slide4 {
+  display: flex;
+  justify-content: space-between;
+}
+.shopingCart-slide4 p:first-child {
+  font-weight: bolder;
+}
+.shopingCart-slide4 p:nth-child(2) {
+  color: rgb(245, 11, 11);
+}
+.shopingCart-slide5 {
+  border-left: 1px solid rgb(192, 189, 189);
+  padding: 10px;
+}
+.shopingCart-slide5 button {
+  width: 93.5%;
+  height: 40px;
+  border: 2px solid rgb(78, 133, 235);
+  background-color: rgb(78, 133, 235);
+}
+.shopingCart-slide5 button:hover {
+  background-color: rgb(44, 115, 247);
+}
+.shopingCart-slide6 p {
+  width: 100%;
+  border-bottom: 1px solid rgb(192, 189, 189);
+}
+
+.shopingCart-slide7 input:first-child {
+  width: 45%;
+  margin-right: 3.5px;
+  height: 40px;
+  margin-bottom: 5px;
+}
+.shopingCart-slide7 input:nth-child(2) {
+  width: 45%;
+  height: 40px;
+  margin-bottom: 5px;
+}
+.shopingCart-slide7 input:nth-child(3) {
+  width: 92.5%;
+  height: 40px;
+  margin-bottom: 5px;
+}
+.shopingCart-slide7 input:nth-child(4) {
+  width: 92.5%;
+  height: 40px;
+  margin-bottom: 5px;
+}

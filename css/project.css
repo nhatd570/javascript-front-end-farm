@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Shadows+Into+Light+Two&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap");
+
+.project-slide2 {
+  width: 100%;
+  height: auto;
+}
+.project-slide2-title1 {
+  width: 80%;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(3);
+  grid-template-columns: repeat(auto-fit, minmax(0, 370px));
+  justify-content: center; /* căn giữa khi ít cột */
+  gap: 10px;
+  margin: 10px auto;
+}
+.project-slide2-title2 {
+  position: relative;
+  font-family: "Manrope";
+  font-size: 30px;
+  font-weight: bold;
+}
+.project-slide2-title2 img {
+  height: 570px;
+}
+.project-slide2-title2 p {
+  width: 163.17px;
+  position: absolute;
+  bottom: 10px;
+  left: 40px;
+  color: #ffff;
+}

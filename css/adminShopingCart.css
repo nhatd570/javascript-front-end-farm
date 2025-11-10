@@ -1,0 +1,29 @@
+.shopingCart {
+  width: 97%;
+  background-color: rgb(246, 241, 241);
+  border-radius: 20px;
+  margin: 20px;
+}
+.shopingCart_table {
+  width: 100%; /* Bảng chiếm toàn bộ chiều rộng */
+  /*table-layout: fixed;*/ /* Rất quan trọng để chia đều không gian */
+}
+.shopingCart_thead {
+  width: auto;
+  background-color: var(--black3);
+}
+.shopingCart_tbody tr:hover {
+  background-color: var(--blue);
+}
+.delivered {
+  color: rgb(57, 237, 7);
+}
+.pending {
+  color: rgb(243, 200, 10);
+}
+.return {
+  color: red;
+}
+.inprogress {
+  color: blue;
+}

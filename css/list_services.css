@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Shadows+Into+Light+Two&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap");
+.list-slide1-title1 {
+  width: 100%;
+  height: auto;
+}
+.list-slide1-title2 {
+  width: 70%;
+  height: 100%;
+  margin: 20px auto;
+  display: flex;
+}
+.list-slide1-title3 {
+  width: 30%;
+  height: auto;
+  border-radius: 20px;
+  background-color: #f8f7f0;
+}
+.list-slide1-title4 {
+  font-family: "Manrope";
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 20px;
+}
+.list-slide1-title5 a {
+  text-decoration: none;
+}
+.list-slide1-title5 p {
+  font-family: "Manrope";
+  font-size: 16px;
+  margin-left: 20px;
+  color: #878680;
+}
+.list-slide1-title6 {
+  width: 80%;
+}
+.list-slide1-title7 img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.list-slide1-title7 p:nth-child(2) {
+  font-family: "Manrope";
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0;
+}
+.list-slide1-title7 p:nth-child(3) {
+  font-family: "Manrope";
+  font-size: 16px;
+  color: #878680;
+}
+.list-slide1-title8 {
+  width: 80%;
+  height: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+.list-slide1-title9 {
+  width: 100%;
+  height: auto;
+}
+.list-slide1-title9 img {
+  height: auto;
+  object-fit: cover;
+}
+.list-slide1-title9 p:nth-child(2) {
+  font-size: 30px;
+  font-family: "Manrope";
+  font-weight: bold;
+  margin: 0;
+}
+.list-slide1-title9 p:nth-child(3) {
+  font-size: 16px;
+  font-family: "Manrope";
+  color: #878680;
+}

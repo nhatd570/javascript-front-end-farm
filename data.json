@@ -1,0 +1,524 @@
+{
+  "about": [
+    {
+      "title": "The Best Agriculture Market",
+      "img1": "slide13.png",
+      "img2": "slide14.png",
+      "comention": "Give lady of they such they sure it. Me contained explained my education. Vulgar as hearts by garret. Perceived determine departure explained no forfeited he something an. Contrasted dissimilar get joy you instrument out reasonably. Again keeps at no meant stuff. To perpetual do existence northward as difficult.",
+      "id": "1"
+    }
+  ],
+  "project": [
+    {
+      "id": "1",
+      "name": "Easy Harvesting",
+      "img": "slide23.png",
+      "detail": "Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "farmer": "Mike Hardson",
+      "duration": "4.5 Months",
+      "location": "Broklyn, New Your"
+    },
+    {
+      "id": "2",
+      "name": "Agriculture Farming",
+      "img": "slide24.png",
+      "detail": "Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "farmer": "Mike Hardson",
+      "duration": "4.5 Months",
+      "location": "Broklyn, New Your"
+    },
+    {
+      "id": "3",
+      "name": "Ecological Farming",
+      "img": "slide25.png",
+      "detail": "Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "farmer": "Mike Hardson",
+      "duration": "4.5 Months",
+      "location": "Broklyn, New Your"
+    },
+    {
+      "id": "4",
+      "name": "Organic Solutions",
+      "img": "slide26.png",
+      "detail": "Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "farmer": "Mike Hardson",
+      "duration": "4.5 Months",
+      "location": "Broklyn, New Your"
+    },
+    {
+      "id": "5",
+      "name": "Fresh Products",
+      "img": "slide27.png",
+      "detail": "Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "farmer": "Mike Hardson",
+      "duration": "4.5 Months",
+      "location": "Broklyn, New Your"
+    },
+    {
+      "id": "6",
+      "name": "Healthy Food",
+      "img": "slide28.png",
+      "detail": "Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "farmer": "Mike Hardson",
+      "duration": "4.5 Months",
+      "location": "Broklyn, New Your"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "name": "Agriculture Products",
+      "img": "slide16.png",
+      "icon": "icon10.png"
+    },
+    {
+      "id": "2",
+      "name": "Organic Products",
+      "img": "slide17.png",
+      "icon": "icon15.png"
+    },
+    {
+      "id": "3",
+      "name": "Fresh Vegetables",
+      "img": "slide18.png",
+      "icon": "icon16.png"
+    },
+    {
+      "id": "4",
+      "name": "Dairy Products",
+      "img": "slide19.png",
+      "icon": "icon17.png"
+    }
+  ],
+  "list-services": [
+    {
+      "id": "1",
+      "services_id": 1,
+      "name": "Agriculture Products",
+      "img": "slide20.png",
+      "detail": "Lorem ipsum is simply free text used by copytyping refreshing. Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the ndustry standard dummy text ever since the 1500s."
+    },
+    {
+      "id": "2",
+      "services_id": 2,
+      "name": "Organic Products",
+      "img": "slide21.png",
+      "detail": "Lorem ipsum is simply free text used by copytyping refreshing. Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the ndustry standard dummy text ever since the 1500s."
+    },
+    {
+      "id": "3",
+      "services_id": 3,
+      "name": "Fresh Vegetables",
+      "img": "slide22.png",
+      "detail": "Lorem ipsum is simply free text used by copytyping refreshing. Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the ndustry standard dummy text ever since the 1500s."
+    },
+    {
+      "id": "4",
+      "services_id": 4,
+      "name": "Dairy Products",
+      "img": "slide19.png",
+      "detail": "Lorem ipsum is simply free text used by copytyping refreshing. Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the ndustry standard dummy text ever since the 1500s."
+    },
+    {
+      "id": "5",
+      "services_id": 1,
+      "name": "Agriculture Products1",
+      "img": "slide21.png",
+      "detail": "Lorem ipsum is simply free text used by copytyping refreshing. Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the ndustry standard dummy text ever since the 1500s."
+    },
+    {
+      "id": "6",
+      "services_id": 1,
+      "name": "Agriculture Products2",
+      "img": "slide22.png",
+      "detail": "Lorem ipsum is simply free text used by copytyping refreshing. Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the ndustry standard dummy text ever since the 1500s."
+    },
+    {
+      "id": "7",
+      "services_id": 2,
+      "name": "Organic Products1",
+      "img": "slide17.png",
+      "detail": "Lorem ipsum is simply free text used by copytyping refreshing. Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the ndustry standard dummy text ever since the 1500s."
+    },
+    {
+      "name": "    GGGHDG        ",
+      "img": "4.jpg.png",
+      "services_id": "1",
+      "detail": "            FSFGSRwqqw1",
+      "id": "41"
+    }
+  ],
+  "productcategories": [
+    {
+      "id": "1",
+      "name": "Vegetable",
+      "image": "rau.jpeg"
+    },
+    {
+      "id": "2",
+      "name": "Tubers",
+      "image": "cu.jpeg"
+    },
+    {
+      "id": "3",
+      "name": "Fruit",
+      "image": "qua.jpeg"
+    }
+  ],
+  "products": [
+    {
+      "id": "3",
+      "name": "Carrot",
+      "product_id": 2,
+      "price": 50,
+      "detail": "Laptop Apple M2 chip",
+      "image": "carot.png"
+    },
+    {
+      "id": "4",
+      "name": "Garlic",
+      "product_id": 2,
+      "price": 20,
+      "detail": "Laptop mỏng nhẹ cao cấp",
+      "image": "garlic.png"
+    },
+    {
+      "id": "5",
+      "name": "Grapes",
+      "product_id": 3,
+      "price": 100,
+      "detail": "Máy tính bảng Apple",
+      "image": "grapes.png"
+    },
+    {
+      "id": "6",
+      "name": "Lettuce",
+      "product_id": 1,
+      "price": 30,
+      "detail": "Đồng hồ thông minh Apple",
+      "image": "lettuce.png"
+    },
+    {
+      "id": "7",
+      "name": "Onions",
+      "product_id": 2,
+      "price": 20,
+      "detail": "Tai nghe Apple chống ồn",
+      "image": "onions.png"
+    },
+    {
+      "id": "711",
+      "name": "Bananas",
+      "product_id": "1",
+      "price": "50",
+      "detail": "Chuối Ngon",
+      "image": "bananas.png"
+    }
+  ],
+  "contact": [
+    {
+      "phone": "666 888 0000",
+      "email": "needhelp@company.com",
+      "address": "80 broklyn golden street line New York, USA",
+      "id": "1"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "customer_name": "Nguyễn Văn A",
+      "customer_address": "Hà Nội",
+      "customer_email": "vana@gmail.com",
+      "customer_phone_number": "0901111111",
+      "created_date": "2023-08-01",
+      "ordersStatus_id": 1
+    },
+    {
+      "id": "2",
+      "customer_name": "Trần Thị B",
+      "customer_address": "Hồ Chí Minh",
+      "customer_email": "thib@gmail.com",
+      "customer_phone_number": "0902222222",
+      "created_date": "2023-08-02",
+      "ordersStatus_id": 2
+    },
+    {
+      "id": "3",
+      "customer_name": "Lê Văn C",
+      "customer_address": "Đà Nẵng",
+      "customer_email": "vanc@gmail.com",
+      "customer_phone_number": "0903333333",
+      "created_date": "2023-08-03",
+      "ordersStatus_id": 3
+    },
+    {
+      "id": "4",
+      "customer_name": "Phạm Thị D",
+      "customer_address": "Hải Phòng",
+      "customer_email": "thid@gmail.com",
+      "customer_phone_number": "0904444444",
+      "created_date": "2023-08-04",
+      "ordersStatus_id": 4
+    },
+    {
+      "id": "5",
+      "customer_name": "Hoàng Văn E",
+      "customer_address": "Cần Thơ",
+      "customer_email": "vane@gmail.com",
+      "customer_phone_number": "0905555555",
+      "created_date": "2023-08-05",
+      "ordersStatus_id": 2
+    },
+    {
+      "customer_name": "Nguyễn Thị F",
+      "customer_address": "Huế",
+      "customer_email": "thif@gmail.com",
+      "customer_phone_number": "0906666666",
+      "ordersStatus_id": "2",
+      "id": "6"
+    },
+    {
+      "id": "7",
+      "customer_name": "Trần Văn G",
+      "customer_address": "Hà Nội",
+      "customer_email": "vang@gmail.com",
+      "customer_phone_number": "0907777777",
+      "created_date": "2023-08-07",
+      "ordersStatus_id": 4
+    },
+    {
+      "customer_name": "Lê Thị H",
+      "customer_address": "Quảng Ninh",
+      "customer_email": "thih@gmail.com",
+      "customer_phone_number": "0908888888",
+      "ordersStatus_id": 3,
+      "id": "8"
+    },
+    {
+      "id": "9",
+      "customer_name": "Phan Văn I",
+      "customer_address": "Bình Dương",
+      "customer_email": "vani@gmail.com",
+      "customer_phone_number": "0909999999",
+      "created_date": "2023-08-09",
+      "ordersStatus_id": 3
+    },
+    {
+      "customer_name": "Vũ Thị K",
+      "customer_address": "Đồng Nai",
+      "customer_email": "thik@gmail.com",
+      "customer_phone_number": "0910000000",
+      "ordersStatus_id": 4,
+      "id": "10"
+    },
+    {
+      "id": "8a18",
+      "customer_name": "Nhã",
+      "customer_phone_number": "0362761557",
+      "customer_address": "Thanh Sơn",
+      "customer_email": "akjask",
+      "created_date": "2025-11-06",
+      "ordersStatus_id": 1
+    },
+    {
+      "id": "3582",
+      "customer_name": "Nhã1",
+      "customer_phone_number": "0362761557",
+      "customer_address": "ạkssj",
+      "customer_email": "kjksfjfd",
+      "created_date": "2025-11-06",
+      "ordersStatus_id": 1
+    },
+    {
+      "id": "9f2b",
+      "customer_name": "Trần Văn B",
+      "customer_phone_number": "0659855555",
+      "customer_address": "ĐỒNG NAI",
+      "customer_email": "trandinhnha050703@gmail.",
+      "created_date": "2025-11-06",
+      "ordersStatus_id": 1
+    },
+    {
+      "customer_name": "Cún",
+      "customer_address": "Biên Hòa",
+      "customer_email": "tran",
+      "customer_phone_number": "0362761557",
+      "ordersStatus_id": 1,
+      "id": "5572c"
+    }
+  ],
+  "orders_status": [
+    {
+      "id": "1",
+      "status": "Delivered"
+    },
+    {
+      "id": "2",
+      "status": "Pending"
+    },
+    {
+      "id": "3",
+      "status": "Return"
+    },
+    {
+      "id": "4",
+      "status": "Inprogress"
+    }
+  ],
+  "order_details": [
+    {
+      "order_id": 1,
+      "product_id": 3,
+      "quantity": 1,
+      "unit_price": 32000000,
+      "id": "8c1c"
+    },
+    {
+      "order_id": 1,
+      "product_id": 7,
+      "quantity": 2,
+      "unit_price": 5500000,
+      "id": "cdd8"
+    },
+    {
+      "order_id": 2,
+      "product_id": 4,
+      "quantity": 1,
+      "unit_price": 29000000,
+      "id": "20da"
+    },
+    {
+      "order_id": 2,
+      "product_id": 8,
+      "quantity": 1,
+      "unit_price": 3500000,
+      "id": "fa73"
+    },
+    {
+      "order_id": 3,
+      "product_id": 3,
+      "quantity": 1,
+      "unit_price": 42000000,
+      "id": "c5bd"
+    },
+    {
+      "order_id": 4,
+      "product_id": 5,
+      "quantity": 2,
+      "unit_price": 22000000,
+      "id": "4578"
+    },
+    {
+      "order_id": 5,
+      "product_id": 6,
+      "quantity": 1,
+      "unit_price": 18000000,
+      "id": "d8ba"
+    },
+    {
+      "order_id": 6,
+      "product_id": 4,
+      "quantity": 1,
+      "unit_price": 35000000,
+      "id": "0a8a"
+    },
+    {
+      "order_id": 7,
+      "product_id": 9,
+      "quantity": 1,
+      "unit_price": 30000000,
+      "id": "6161"
+    },
+    {
+      "order_id": 8,
+      "product_id": 711,
+      "quantity": 2,
+      "unit_price": 9500000,
+      "id": "2c7f"
+    },
+    {
+      "order_id": 9,
+      "product_id": 6,
+      "quantity": 1,
+      "unit_price": 32000000,
+      "id": "0c55"
+    },
+    {
+      "order_id": 10,
+      "product_id": 4,
+      "quantity": 1,
+      "unit_price": 29000000,
+      "id": "355c"
+    },
+    {
+      "id": "4b4f",
+      "product_id": 3,
+      "quantity": 2,
+      "unit_price": 50,
+      "order_id": "8a18"
+    },
+    {
+      "id": "643b",
+      "product_id": 4,
+      "quantity": 2,
+      "unit_price": 20,
+      "order_id": "8a18"
+    },
+    {
+      "id": "731b",
+      "product_id": 4,
+      "quantity": 1,
+      "unit_price": 20,
+      "order_id": "3582"
+    },
+    {
+      "id": "2915",
+      "product_id": 7,
+      "quantity": 1,
+      "unit_price": 20,
+      "order_id": "3582"
+    },
+    {
+      "id": "f8d7",
+      "product_id": 5,
+      "quantity": 2,
+      "unit_price": 100,
+      "order_id": "3582"
+    },
+    {
+      "id": "0481",
+      "product_id": 7,
+      "quantity": 1,
+      "unit_price": 20,
+      "order_id": "9f2b"
+    },
+    {
+      "id": "75ee",
+      "product_id": 3,
+      "quantity": 1,
+      "unit_price": 50,
+      "order_id": "9f2b"
+    },
+    {
+      "id": "397c",
+      "product_id": 4,
+      "quantity": 1,
+      "unit_price": 20,
+      "order_id": "9f2b"
+    },
+    {
+      "id": "3875",
+      "product_id": 3,
+      "quantity": 1,
+      "unit_price": 50,
+      "order_id": "5572c"
+    },
+    {
+      "id": "d3b0",
+      "product_id": 4,
+      "quantity": 1,
+      "unit_price": 20,
+      "order_id": "5572c"
+    }
+  ]
+}

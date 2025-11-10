@@ -1,0 +1,241 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Shadows+Into+Light+Two&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap");
+
+.shop-slide1 {
+  width: 100%;
+}
+.shop-slide2 {
+  width: 80%;
+  margin: 20px auto;
+  display: flex;
+}
+.shop-slide3 {
+  width: 20%;
+}
+.shop-slide4 {
+  position: relative;
+  width: 100%;
+  background-color: #eec044;
+  height: 76px;
+  display: flex;
+  border-radius: 20px;
+}
+.shop-slide4 input {
+  width: 100%;
+  border-radius: 20px;
+  padding-left: 20px;
+  background-color: #eec044;
+}
+.shop-slide4 input::placeholder {
+  font-size: 14px;
+  padding-left: 20px;
+  font-family: "Manrope";
+  color: #ffffff;
+}
+
+.shop-slide4 a {
+  position: absolute;
+  height: 40px;
+  width: 40px;
+  right: 0;
+  top: 29%;
+}
+.shop-slide5 {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-family: sans-serif;
+  margin-top: 10px;
+}
+.shop-slide6 {
+  width: 80%;
+  margin: 20px;
+}
+.shop-slide6 h4 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+  padding-bottom: 10px;
+}
+.shop-slide7 {
+  position: relative;
+  height: 5px;
+  background: #ddd;
+  margin: 20px 0;
+}
+.range {
+  position: absolute;
+  height: 5px;
+  background: gold;
+}
+.shop-slide7 input[type="range"] {
+  -webkit-appearance: none;
+  position: absolute;
+  width: 100%;
+  background: none;
+  pointer-events: none;
+  height: 5px; /* track cao bằng .slider */
+  top: 0; /* đặt cùng vị trí track */
+}
+.shop-slide7 input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #000;
+  cursor: pointer;
+  pointer-events: all;
+  margin-top: -6.5px; /* căn giữa thumb */
+}
+.shop-slide7 input[type="range"]::-moz-range-thumb {
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #000;
+  cursor: pointer;
+}
+.shop-slide8 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.btn-apply {
+  margin-top: 10px;
+  background: green;
+  color: white;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.shop-slide9 {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 20px;
+  border: 1px solid #ece7e2;
+}
+.shop-slide10 {
+  width: 80%;
+  margin: 20px;
+}
+.shop-slide11 {
+  font-size: 20px;
+  font-family: "Manrope";
+  font-weight: bold;
+}
+.shop-slide12 {
+  margin-bottom: 10px;
+
+  font-family: "Manrope";
+  font-size: 16px;
+}
+.shop-slide12 a {
+  text-decoration: none;
+}
+.shop-slide12 a p {
+  color: #878680;
+}
+.shop-slide12 a p:hover {
+  color: #f6d413;
+}
+.shop-slide13 {
+  width: 80%;
+  margin-left: 30px;
+}
+.shop-slide14 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.shop-slide15 {
+  font-family: "Manrope";
+  font-size: 18px;
+  color: #878680;
+}
+.shop-slide16 {
+  width: 270px;
+  height: 76px;
+}
+.shop-slide16 select {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  border: 1px solid #878680;
+  color: #878680;
+  padding: 20px;
+}
+.shop-slide17 {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  margin: 10px auto;
+}
+.shop-slide18 {
+  position: relative;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(185, 185, 185, 0.3);
+}
+.shop-slide18 img {
+  width: 100%;
+  height: auto;
+  width: 269.97px;
+  height: 299.14px;
+}
+.shop-slide18 p:nth-child(2) {
+  font-size: 22px;
+  font-family: "Manrope";
+  font-weight: bold;
+  color: #1f1e17;
+  margin: 0;
+}
+.shop-slide18 p:nth-child(3) {
+  font-size: 16px;
+  font-family: "Manrope";
+  color: #4baf47;
+}
+.shop-slide18 a:nth-child(4) {
+  position: absolute;
+  display: inline-block; /* hoặc block */
+  width: 50px;
+  height: 50px;
+  line-height: 60px; /* căn chữ giữa theo chiều dọc */
+  text-align: center; /* căn chữ giữa theo chiều ngang */
+  background-color: #4baf47;
+  right: 30px;
+  bottom: 25px;
+  border-radius: 50px;
+}
+.shop-slide18 a:nth-child(4) img {
+  width: 25px;
+  height: 25px;
+}
+.shop-slide19 {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+.shop-slide19 a {
+  width: 40px;
+  height: 40px;
+  text-decoration: none;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #878680;
+}
+.shop-slide19 a:hover {
+  background-color: #4baf47;
+  color: #ffffff;
+}
+.shop-slide19 a p {
+  font-family: "Manrope";
+  font-size: 16px;
+}

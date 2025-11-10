@@ -1,0 +1,141 @@
+.detailsServices {
+  position: relative;
+  width: 100%;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-gap: 30px;
+}
+.detailsServices.recentServices {
+  position: relative;
+  min-height: 500px;
+  background: var(--white);
+  padding: 20px;
+  box-shadow: 0 7px 25px rgba(210, 32, 32, 0.08);
+  border-radius: 20px;
+}
+.admin-Project {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #b0aeae;
+}
+.admin-Project P {
+  padding-top: 20px;
+  color: var(--blue);
+  font-weight: 500;
+  font-size: 1.5em;
+}
+.admin-Project textarea:nth-child(2) {
+  width: 100%;
+  height: 50px;
+  border-radius: 10px;
+  border: 2px solid rgba(171, 168, 168);
+}
+
+.admin-Project textarea:nth-child(2) {
+  padding-left: 20px;
+  padding-top: 15px;
+}
+.admin-ProjectFrom {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.admin-ProjectFrom div:nth-child(2) input {
+  width: 100%;
+  height: 50px;
+  border-radius: 10px;
+  border: 2px solid #b0aeae;
+}
+.admin-ProjectFrom div:nth-child(2) input[type="date"] {
+  padding-left: 30px;
+  padding-right: 30px;
+  font-size: 15px;
+  color: #7e7d7d;
+}
+.admin-Project textarea:nth-child(5) {
+  width: 100%;
+  border-radius: 10px;
+}
+.admin-ServicesInput button {
+  width: 100px;
+  height: 30px;
+  border-radius: 20px;
+  border: 1px;
+}
+.admin-ServicesInput button:hover {
+  background-color: var(--blue);
+  color: var(--white);
+}
+
+.admin-Servicesimg {
+  width: 100%;
+  height: auto;
+}
+.admin-Servicesimg img {
+  width: 100%;
+  height: auto;
+}
+.file-upload-container {
+  display: flex;
+  border: 1px dotted #b0aeae;
+  flex-direction: column; /* chữ ở trên, nút ở dưới */
+  align-items: center; /* căn giữa ngang */
+  justify-content: center;
+  height: 200px; /* chiều cao vùng chứa, bạn chỉnh theo ý */
+}
+#file-name {
+  margin-bottom: 10px; /* cách chữ với nút */
+  font-size: 14px;
+  color: #333;
+}
+.custom-upload {
+  display: inline-block;
+  background: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.custom-upload:hover {
+  background: #45a049;
+}
+.admin-table {
+  width: 100%;
+
+  background-color: #b0aeae;
+}
+.admin-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+.admin-table table thead {
+  background-color: var(--blue);
+}
+.admin-table table thead tr {
+  font-size: 600;
+}
+.admin-table table thead tr td {
+  text-align: center;
+  height: 50px;
+  border: 1px solid var(--white);
+}
+.admin-table tbody tr td {
+  border: 1px solid var(--white);
+  text-align: center;
+}
+.admin-table tbody tr td:nth-child(3) img {
+  width: 80px;
+  margin: 3px 3px;
+}
+.admin-table tbody tr td:nth-child(4) button {
+  width: 100px;
+  height: 30px;
+  border: 2px solid #b0aeae;
+  border-radius: 20px;
+}
+.admin-table tbody tr td:nth-child(4) button:hover {
+  background-color: var(--blue);
+}

@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Shadows+Into+Light+Two&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap");
+
+.contact-slide1 {
+  width: 100%;
+}
+.contact-slide2 {
+  width: 80%;
+  display: flex;
+  margin: 20px auto;
+}
+.contact-slide3 {
+  width: 50%;
+}
+.contact-slide4 {
+  font-family: "Covered By Your Grace";
+  font-size: 30px;
+  color: rgb(65, 239, 26);
+  margin: 0;
+}
+.contact-slide5 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.contact-slide5 img {
+  width: 20px;
+  height: 20px;
+}
+.contact-slide5 p {
+  font-size: 20px;
+  margin: 0;
+  font-weight: bold;
+  padding-left: 10px;
+  color: #878680;
+}
+.contact-slide6 {
+  width: 50%;
+  border-radius: 25px;
+  background-color: rgb(57, 210, 29);
+}
+.contact-slide7 p:first-child {
+  font-family: "Covered By Your Grace";
+  font-size: 24px;
+  color: #eec044;
+  margin: 0;
+  padding-left: 40px;
+}
+.contact-slide7 p:nth-child(2) {
+  font-family: "Manrope";
+  font-size: 48px;
+  font-weight: bolder;
+  margin: 0;
+  padding-left: 40px;
+}
+.contact-slide8 {
+  padding-top: 10px;
+  padding-left: 40px;
+}
+.contact-slide8 input:first-child {
+  width: 240.14px;
+  height: 60px;
+  border-radius: 20px;
+}
+.contact-slide8 input:nth-child(2) {
+  width: 240.14px;
+  height: 60px;
+  border-radius: 20px;
+}
+.contact-slide8 input:nth-child(3) {
+  width: 490px;
+  height: 60px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+.contact-slide8 button:nth-child(4) {
+  width: 206.66px;
+  height: 60px;
+  border-radius: 20px;
+  background-color: #e5c511;
+  border: 1px solid #e5c511;
+  margin: 20px 150px;
+  font-size: 16px;
+  color: aliceblue;
+}
+.contact-slide9 {
+  width: 100%;
+  height: auto;
+}
+.contact-slide9 iframe {
+  width: 100%;
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/admin.css" />
+    <link rel="stylesheet" href="css/adminshopCartDetail.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="navigation">
+        <ul>
+          <li>
+            <a href="#">
+              <span class="icon"><ion-icon name="logo-apple"></ion-icon></span>
+              <span class="title">Brand Name</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span class="icon"
+                ><ion-icon name="home-outline"></ion-icon
+              ></span>
+              <span class="title">Dashbord</span>
+            </a>
+          </li>
+          <li>
+            <a href="adminAbout.html">
+              <span class="icon"
+                ><ion-icon name="people-outline"></ion-icon
+              ></span>
+              <span class="title">About</span>
+            </a>
+          </li>
+          <li>
+            <a href="adminServices.html">
+              <span class="icon"
+                ><ion-icon name="people-outline"></ion-icon
+              ></span>
+              <span class="title">Services</span>
+            </a>
+          </li>
+          <li>
+            <a href="adminListServices.html">
+              <span class="icon"
+                ><ion-icon name="people-outline"></ion-icon
+              ></span>
+              <span class="title">List-Services</span>
+            </a>
+          </li>
+          <li>
+            <a href="adminProject.html">
+              <span class="icon"
+                ><ion-icon name="people-outline"></ion-icon
+              ></span>
+              <span class="title">ProJect</span>
+            </a>
+          </li>
+          <li>
+            <a href="adminShopCategories.html">
+              <span class="icon"
+                ><ion-icon name="people-outline"></ion-icon
+              ></span>
+              <span class="title">Shop-Categories</span>
+            </a>
+          </li>
+          <li>
+            <a href="adminShop.html">
+              <span class="icon"
+                ><ion-icon name="people-outline"></ion-icon
+              ></span>
+              <span class="title">Shop</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span class="icon"
+                ><ion-icon name="chatbubble-outline"></ion-icon
+              ></span>
+              <span class="title">Message</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span class="icon"
+                ><ion-icon name="help-outline"></ion-icon
+              ></span>
+              <span class="title">Help</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span class="icon"
+                ><ion-icon name="settings-outline"></ion-icon
+              ></span>
+              <span class="title">Settings</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span class="icon"
+                ><ion-icon name="lock-closed-outline"></ion-icon
+              ></span>
+              <span class="title">Password</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span class="icon"
+                ><ion-icon name="log-out-outline"></ion-icon
+              ></span>
+              <span class="title">Sign Out</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- main -->
+    <div class="main">
+      <div class="topbar">
+        <div class="toggle">
+          <ion-icon name="menu-outline"></ion-icon>
+        </div>
+        <!-- search -->
+        <div class="search">
+          <label>
+            <input type="text" placeholder="Search here" />
+            <ion-icon name="search-outline"></ion-icon>
+          </label>
+        </div>
+        <!-- UserImg -->
+        <div class="user">
+          <img src="img/user.png" alt="" />
+        </div>
+      </div>
+      <!--Cards-->
+      <div class="cardBox">
+        <div class="card">
+          <div>
+            <div class="numvers">1,504</div>
+            <div class="carName">Daily Views</div>
+          </div>
+          <div class="iconBx">
+            <ion-icon name="eye-outline"></ion-icon>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <div class="numvers">80</div>
+            <div class="carName">Sales</div>
+          </div>
+          <div class="iconBx">
+            <ion-icon name="cart-outline"></ion-icon>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <div class="numvers">284</div>
+            <div class="carName">Comments</div>
+          </div>
+          <div class="iconBx">
+            <ion-icon name="chatbubbles-outline"></ion-icon>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <div class="numvers">$7,842</div>
+            <div class="carName">Earning</div>
+          </div>
+          <div class="iconBx">
+            <ion-icon name="cash-outline"></ion-icon>
+          </div>
+        </div>
+      </div>
+      <div class="shopingCart_Detail">
+        <div class="shopingCart_Detail-slide1">
+          <h1>DETAIL CUSTUMER</h1>
+          <div class="shopingCart_Detail-slide2">
+            <p>CUSTOMER ID:</p>
+            <input type="text" id="customer-id-display" />
+            <p>CUSTOMER NAME:</p>
+            <input type="text" id="customer-name-input" />
+            <p>CUSTOMER EMAIL:</p>
+            <input type="text" id="customer-email-input" />
+            <p>CUSTOMER PHONE NUMBER:</p>
+            <input type="text" id="customer-phone-input" />
+            <p>CUSTOMER STATUS:</p>
+            <select name="order_status" id="orderStatus">
+              <option value="1">Delivered</option>
+              <option value="2">Pending</option>
+              <option value="3">Return</option>
+              <option value="4">Inprogress</option>
+            </select>
+            <p>CUSTOMER ADDRESS:</p>
+            <input type="text" id="customer-address-input" />
+          </div>
+          <button class="upload" onclick="handleUploatCourses()">
+            Cập Nhật
+          </button>
+        </div>
+      </div>
+      <div class="shopingCart_Detail-slide3">
+        <h1>Chi Tiết Đơn Hàng</h1>
+        <table class="shopingCart_Detail-slide4">
+          <thead>
+            <tr>
+              <td>STT</td>
+              <td>Hình ảnh</td>
+              <td>Tên sản phẩm</td>
+              <td>Đơn giá</td>
+              <td>Số lượng</td>
+              <td>Tạm tính</td>
+            </tr>
+          </thead>
+          <tbody id="shopingCart_Detail-slide3">
+            <tr>
+              <td>1</td>
+              <td><img src="img/product/grapes.png" alt="" /></td>
+              <td>prapes</td>
+              <td>$50</td>
+              <td>5</td>
+              <td>$250</td>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td><img src="img/product/grapes.png" alt="" /></td>
+              <td>prapes</td>
+              <td>$50</td>
+              <td>5</td>
+              <td>$250</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="shopingCart_Detail-slide5">
+          <p>Tổng giá trị đơn hàng: <span id="total">$250</span></p>
+        </div>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script src="js/admin.js"></script>
+    <script src="js/adminShopingCartDetail.js"></script>
+  </body>
+</html>
